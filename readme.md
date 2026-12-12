@@ -1,3 +1,5 @@
+Español | [English](README.en.md)
+
 # 🎟️ WHATSAPP_TICKETS
 
 **WHATSAPP_TICKETS** es un sistema de atención automatizado por WhatsApp, diseñado para gestionar el flujo completo de reserva y pago de tickets. Está construido con **FastAPI**, utilizando una arquitectura modular y lógica conversacional basada en **fases** y **estados**, integrando la **WhatsApp Cloud API**.
