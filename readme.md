@@ -27,6 +27,24 @@ Cada mensaje del usuario se procesa según la fase y estado actual, lo que permi
 
 ---
 
+## Primeros pasos
+
+1. Crea un entorno virtual e instala las dependencias con `pip install -r requirements.txt`.
+2. Crea un archivo `.env` con las variables de abajo. Nunca lo subas al repositorio.
+
+| Variable | Para qué sirve |
+|---|---|
+| `DB_USER`, `DB_PASSWORD`, `DB_HOST`, `DB_PORT`, `DB_NAME` | Conexión a la base de datos (PostgreSQL) |
+| `WHATSAPP_CLOUD_TOKEN` | Token de acceso de la WhatsApp Cloud API |
+| `NUMBER_ID` | ID del número de WhatsApp desde el que se envían los mensajes |
+| `META_HUB_TOKEN` | Token de verificación del webhook de Meta |
+| `ENV` | `production` en producción, cualquier otro valor para desarrollo |
+| `PORT` | Puerto en el que escucha el servidor |
+
+3. Desde la carpeta `app/`, ejecuta `python main.py` y apunta el webhook de la WhatsApp Cloud API a tu servidor.
+
+---
+
 ## Estructura del Proyecto
 
 ```
