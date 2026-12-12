@@ -27,6 +27,24 @@ Every message from the user is processed according to the current phase and stat
 
 ---
 
+## Getting started
+
+1. Create a virtual environment and install the dependencies with `pip install -r requirements.txt`.
+2. Create a `.env` file with the variables below. Never commit it to the repository.
+
+| Variable | Purpose |
+|---|---|
+| `DB_USER`, `DB_PASSWORD`, `DB_HOST`, `DB_PORT`, `DB_NAME` | Database connection (PostgreSQL) |
+| `WHATSAPP_CLOUD_TOKEN` | WhatsApp Cloud API access token |
+| `NUMBER_ID` | ID of the WhatsApp number used to send messages |
+| `META_HUB_TOKEN` | Verify token for the Meta webhook |
+| `ENV` | Set to `production` in production, any other value for development |
+| `PORT` | Port the server listens on |
+
+3. From the `app/` folder, run `python main.py` and point your WhatsApp Cloud API webhook to the server.
+
+---
+
 ## Project structure
 
 ```
