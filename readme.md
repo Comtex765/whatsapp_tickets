@@ -1,12 +1,12 @@
 Español | [English](README.en.md)
 
-# 🎟️ WHATSAPP_TICKETS
+# WHATSAPP_TICKETS
 
 **WHATSAPP_TICKETS** es un sistema de atención automatizado por WhatsApp, diseñado para gestionar el flujo completo de reserva y pago de tickets. Está construido con **FastAPI**, utilizando una arquitectura modular y lógica conversacional basada en **fases** y **estados**, integrando la **WhatsApp Cloud API**.
 
 ---
 
-## 🚀 ¿Qué hace este sistema?
+## ¿Qué hace este sistema?
 
 - Registra usuarios nuevos desde WhatsApp de manera automatizada.
 - Gestiona reservas de tickets en un flujo conversacional.
@@ -16,7 +16,7 @@ Español | [English](README.en.md)
 
 ---
 
-## 🧠 ¿Cómo funciona?
+## ¿Cómo funciona?
 
 El sistema está diseñado con una **arquitectura por fases y estados**, simulando un chatbot estructurado:
 
@@ -27,7 +27,7 @@ Cada mensaje del usuario se procesa según la fase y estado actual, lo que permi
 
 ---
 
-## 🗂️ Estructura del Proyecto
+## Estructura del Proyecto
 
 ```
 WHATSAPP_TICKETS/
@@ -71,15 +71,15 @@ WHATSAPP_TICKETS/
 ```
 
 
-## 👨‍💻 Autor
+## Autor
 
 **Desarrollado por:**  Fernando Novillo
 
-Estudiante de Ingeniería en Software – Escuela Superior Politécnica de Chimborazo.  
+Ingeniero de Software, Escuela Superior Politécnica de Chimborazo (ESPOCH).  
 
 ---
 
-## 📬 Contacto
+## Contacto
 
-- 📧 Email: ferchon123443@gmail.com  
-- 💻 GitHub: [Comtex765](https://github.com/Comtex765)
+- LinkedIn: [Fernando Novillo Aguirre](https://www.linkedin.com/in/fernando-novillo-aguirre-9b2023171/)
+- GitHub: [Comtex765](https://github.com/Comtex765)
