@@ -93,4 +93,4 @@ WHATSAPP_TICKETS/
 ## Author
 
 Developed by **Fernando Novillo**, software engineer from the Escuela Superior Politécnica de Chimborazo (ESPOCH).
-GitHub: [Comtex765](https://github.com/Comtex765)
+GitHub: [Fendrar](https://github.com/Fendrar)

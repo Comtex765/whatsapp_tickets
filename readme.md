@@ -100,4 +100,4 @@ Ingeniero de Software, Escuela Superior Politécnica de Chimborazo (ESPOCH).
 ## Contacto
 
 - LinkedIn: [Fernando Novillo Aguirre](https://www.linkedin.com/in/fernando-novillo-aguirre-9b2023171/)
-- GitHub: [Comtex765](https://github.com/Comtex765)
+- GitHub: [Fendrar](https://github.com/Fendrar)
